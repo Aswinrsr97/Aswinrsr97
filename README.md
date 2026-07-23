@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Aswin Krishna
 
-<!--
-**Aswinrsr97/Aswinrsr97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I specialize in:
+- Business Requirement Documents (BRD)
+- Functional Requirement Documents (FRD)
+- API Analysis
+- SQL
+- Power BI
+- UAT
+- Jira
+- Agile Scrum
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Insurance B2B Portal
+📌 Loan Management System
+📌 Power BI Sales Dashboard
+📌 SQL Business Insights
+
+Currently Learning
+- Product Management
+- AI for Business Analysis
+- API Integrations
+
